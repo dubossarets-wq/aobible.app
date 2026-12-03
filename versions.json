@@ -1,6 +1,12 @@
 {
  "versions": [
   {
+   "build": "20261203-213328",
+   "date": "2026-12-03T21:33:28.646Z",
+   "version": "0.1.0",
+   "notes": "API.Bible: online catalog offers only English and Russian translations"
+  },
+  {
    "build": "20261203-114759",
    "date": "2026-12-03T11:47:59.791Z",
    "version": "0.1.0",
@@ -589,5 +595,5 @@
    "notes": "Первая версия на aobible.app"
   }
  ],
- "latest": "20261203-114759"
+ "latest": "20261203-213328"
 }
