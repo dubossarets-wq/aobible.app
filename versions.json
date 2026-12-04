@@ -1,6 +1,12 @@
 {
  "versions": [
   {
+   "build": "20261204-111332",
+   "date": "2026-12-04T11:13:32.115Z",
+   "version": "0.1.0",
+   "notes": "Player sliders: springy grow, rubber-band stretch past the ends, time labels and volume icons grow with the bar"
+  },
+  {
    "build": "20261204-110236",
    "date": "2026-12-04T11:02:36.722Z",
    "version": "0.1.0",
@@ -661,5 +667,5 @@
    "notes": "Первая версия на aobible.app"
   }
  ],
- "latest": "20261204-110236"
+ "latest": "20261204-111332"
 }
