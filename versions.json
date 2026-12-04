@@ -1,6 +1,12 @@
 {
  "versions": [
   {
+   "build": "20261204-110236",
+   "date": "2026-12-04T11:02:36.722Z",
+   "version": "0.1.0",
+   "notes": "Player: text picker lists all translations like the reader's picker (primary star first, interlinears last, ones without the book dimmed)"
+  },
+  {
    "build": "20261204-104455",
    "date": "2026-12-04T10:44:55.076Z",
    "version": "0.1.0",
@@ -655,5 +661,5 @@
    "notes": "Первая версия на aobible.app"
   }
  ],
- "latest": "20261204-104455"
+ "latest": "20261204-110236"
 }
